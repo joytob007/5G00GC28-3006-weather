@@ -1,0 +1,15 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+canvas {
+  max-height: 400px;
+}
+
+#stats p {
+  margin: 5px 0;
+}
